@@ -1,0 +1,6 @@
+fastapi<1
+uvicorn<1
+langchain-openai>=1,<2
+pydantic>=2,<3
+pydantic-settings>=2,<3
+httpx<1
